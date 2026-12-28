@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToTalk Academy | Learn English Online in Egypt | From Zero to Hero</title>
+  <meta name="description" content="Master spoken English with 1-to-1 and group live sessions. Egypt's premier structured CEFR English academy from beginner to mastery." />
+  <meta name="keywords" content="English courses Egypt, learn English Cairo, spoken English, CEFR, business English, English conversation" />
+  <meta name="author" content="ToTalk Academy" />
+  <meta name="geo.region" content="EG" />
+  <meta name="geo.placename" content="Cairo" />
+
+<link rel="icon" type="image/x-icon" href="assets/totalk-logo-ico.ico">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ToTalk Academy | Learn English Online in Egypt" />
+  <meta property="og:description" content="Structured live English sessions from Zero to Hero. Personalized 1-to-1 coaching and interactive cohorts." />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/totalk-logo.png" />
+
+  <!-- Fonts & Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body class="bg-background text-foreground antialiased selection:bg-primary/20 selection:text-primary">
+
+  <!-- =========================================================================
+       1. Sticky Navigation Bar
+       ========================================================================= -->
+  <header class="sticky top-0 z-50 border-b border-border/70 bg-background/80 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-5 py-3.5" aria-label="Main navigation">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-3">
+        <img src="assets/totalk-logo.png" alt="ToTalk Academy Logo" class="h-11 w-11 rounded-full border border-border/60 object-cover shadow-sm" />
+        <span class="font-display text-2xl font-bold tracking-tight text-navy">ToTalk</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="hidden items-center gap-7 text-sm font-medium text-muted-foreground md:flex">
+        <a href="#top" class="transition-colors hover:text-foreground">Home</a>
+        <a href="#about" class="transition-colors hover:text-foreground">About Us</a>
+        <a href="#courses" class="transition-colors hover:text-foreground">Courses</a>
+        <a href="#journey" class="transition-colors hover:text-foreground">Learning Journey</a>
+        <a href="#contact" class="transition-colors hover:text-foreground">Contact</a>
+      </div>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-3">
+        <!-- Language Switcher -->
+        <div class="flex items-center rounded-full border border-border p-0.5 text-xs" id="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true" class="rounded-full bg-primary px-3 py-1 font-medium text-primary-foreground transition-colors">EN</button>
+          <button type="button" data-lang="ar" aria-pressed="false" class="rounded-full px-3 py-1 font-medium text-muted-foreground transition-colors hover:text-foreground">عربي</button>
+        </div>
+
+        <a href="login.html" class="hidden text-sm font-medium text-foreground transition-colors hover:text-primary sm:inline-block">Login</a>
+
+        <a href="register.html" class="hidden h-9 items-center justify-center rounded-md bg-primary px-4 text-xs font-semibold uppercase tracking-wider text-primary-foreground shadow transition-colors hover:bg-primary/90 sm:inline-flex">
+          Register
+        </a>
+
+        <!-- Mobile menu button -->
+        <button type="button" id="menu-toggle" class="inline-flex h-9 w-9 items-center justify-center rounded-md border border-border text-foreground transition-colors hover:bg-accent md:hidden" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu Panel -->
+    <div id="mobile-menu" class="hidden border-t border-border/70 bg-background/95 px-5 pb-5 pt-3 md:hidden">
+      <div class="flex flex-col text-sm font-medium text-muted-foreground">
+        <a href="#top" class="border-b border-border/60 py-3 transition-colors hover:text-foreground">Home</a>
+        <a href="#about" class="border-b border-border/60 py-3 transition-colors hover:text-foreground">About Us</a>
+        <a href="#courses" class="border-b border-border/60 py-3 transition-colors hover:text-foreground">Courses</a>
+        <a href="#journey" class="border-b border-border/60 py-3 transition-colors hover:text-foreground">Learning Journey</a>
+        <a href="#contact" class="border-b border-border/60 py-3 transition-colors hover:text-foreground">Contact</a>
+        <a href="login.html" class="border-b border-border/60 py-3 text-foreground transition-colors hover:text-primary">Login</a>
+      </div>
+      <a href="#enroll" class="mt-4 inline-flex h-11 w-full items-center justify-center rounded-md bg-primary px-4 text-sm font-semibold text-primary-foreground shadow transition-colors hover:bg-primary/90">Enroll</a>
+    </div>
+  </header>
+
+  <main>
+  <!-- =========================================================================
+       2. Hero Section
+       ========================================================================= -->
+  <section id="top" class="relative overflow-hidden px-5 pb-24 pt-14 sm:pt-20">
+    <div class="mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
+      <div>
+        <span class="inline-flex rounded-full border border-primary/40 bg-primary/10 px-4 py-1.5 text-xs font-medium tracking-wide text-primary">
+          From Zero to Hero
+        </span>
+
+        <h1 class="mt-6 font-display text-5xl leading-[1.05] text-navy sm:text-6xl lg:text-7xl">
+          Your English Journey Starts Here.
+        </h1>
+
+        <p class="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+          Build your confidence, improve your communication skills, and unlock opportunities through structured English programs designed around your goals.
+        </p>
+
+<div class="mt-8 flex flex-wrap gap-3">
+          <a href="https://sites.google.com/view/cefrenglishconversationplaceme/full-page-embed"  target="_blank" class="inline-flex h-11 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground">
+            Know Your Level
+          </a>
+
+
+          <a href="#enroll" class="inline-flex h-11 items-center justify-center rounded-md bg-primary px-8 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90">
+            Start Your Journey
+          </a>
+        </div>
+      </div>
+
+      <div class="relative mx-auto max-w-xl">
+        <div class="absolute -inset-6 -z-10 rounded-[3rem] bg-primary/15 blur-3xl"></div>
+        <img
+          src="assets/meetingtable.jpg"
+          alt="Students learning English at ToTalk Academy"
+          class="w-full rounded-[2rem] border border-border object-cover shadow-[var(--shadow-lux)]"
+          width="1280"
+          height="900"
+        />
+        <img
+          src="assets/totalk-logo.png"
+          alt="ToTalk Academy owl mascot"
+          class="absolute -bottom-8 start-0 h-24 w-24 rounded-full border-4 border-background shadow-[var(--shadow-gold)]"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. Why ToTalk (4 Key Selling Points)
+       ========================================================================= -->
+  <section class="px-5 py-24">
+    <div class="mx-auto max-w-6xl">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">Why choose us</p>
+        <h2 class="mt-4 font-display text-4xl text-navy sm:text-5xl">A clearer path to confident English</h2>
+      </div>
+
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="surface-card h-full rounded-2xl p-6">
+          <h3 class="font-display text-xl text-primary">Qualified Instructors</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Learn with experienced educators dedicated to practical fluency.</p>
+        </article>
+
+        <article class="surface-card h-full rounded-2xl p-6">
+          <h3 class="font-display text-xl text-primary">Structured Learning Paths</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Step-by-step CEFR progression from beginner foundations to mastery.</p>
+        </article>
+
+        <article class="surface-card h-full rounded-2xl p-6">
+          <h3 class="font-display text-xl text-primary">Individual &amp; Group Options</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Choose private one-to-one coaching or dynamic cohort discussions.</p>
+        </article>
+
+        <article class="surface-card h-full rounded-2xl p-6">
+          <h3 class="font-display text-xl text-primary">Real-Life Communication</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Focus on real-world conversations, interviews, and workplace communication.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. The Problem
+       ========================================================================= -->
+  <section class="px-5 py-24">
+    <div class="mx-auto max-w-5xl">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">The problem</p>
+        <h2 class="mt-4 font-display text-4xl text-navy sm:text-5xl">Traditional methods keep you stuck</h2>
+      </div>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
+        <article class="surface-card h-full rounded-3xl p-7">
+          <h3 class="font-display text-2xl text-navy">Endless Grammar Rules</h3>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">You memorize formulas for years, but freeze when it's time to speak in meetings or casual settings.</p>
+        </article>
+
+        <article class="surface-card h-full rounded-3xl p-7">
+          <h3 class="font-display text-2xl text-navy">No Real Practice</h3>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">Passive video courses and crowded classrooms leave you with zero personalized speaking time.</p>
+        </article>
+
+        <article class="surface-card h-full rounded-3xl p-7">
+          <h3 class="font-display text-2xl text-navy">No Clear Path</h3>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">Without structured milestones, you restart from the beginning repeatedly without tangible results.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. The Solution
+       ========================================================================= -->
+  <section class="px-5 py-24">
+    <div class="mx-auto max-w-6xl">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">Our solution</p>
+        <h2 class="mt-4 font-display text-4xl text-navy sm:text-5xl">How ToTalk transforms your spoken English</h2>
+      </div>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
+        <article class="surface-card overflow-hidden rounded-3xl p-8">
+          <img src="assets/Ladyon2laptops.jpg" alt="Interactive live sessions" class="h-48 w-full rounded-2xl object-cover" loading="lazy" />
+          <h3 class="mt-6 font-display text-2xl text-navy">Active Speaking First</h3>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">Every live session gives you the floor to converse, debate, and receive live pronunciation and syntax coaching.</p>
+        </article>
+
+        <article class="surface-card overflow-hidden rounded-3xl p-8">
+          <img src="assets/meetingtable.jpg" alt="Guided mentor feedback" class="h-48 w-full rounded-2xl object-cover" loading="lazy" />
+          <h3 class="mt-6 font-display text-2xl text-navy">Structured CEFR Levels</h3>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">Follow a tested staircase from Zero to Hero with clear benchmarks and regular progress assessments.</p>
+        </article>
+
+        <article class="surface-card overflow-hidden rounded-3xl p-8">
+          <img src="assets/academy-certificate.jpg" alt="Accredited certificate" class="h-48 w-full rounded-2xl object-cover" loading="lazy" />
+          <h3 class="mt-6 font-display text-2xl text-navy">Real-World Confidence</h3>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">Prepare for interviews, workplace presentations, and overseas travel with practical dialogue simulations.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       6. Courses & Pricing Packages
+       ========================================================================= -->
+  <section id="courses" class="px-5 py-24">
+    <div class="mx-auto max-w-6xl">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">Structured learning</p>
+        <h2 class="mt-4 font-display text-4xl text-navy sm:text-5xl">Programs built for your ambition</h2>
+        <p class="mt-4 text-muted-foreground">Every tier includes live instruction, personalized teacher feedback, and our proven Zero-to-Hero roadmap.</p>
+      </div>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Package 1: Fresh -->
+        <article class="surface-card relative flex h-full flex-col rounded-3xl p-8 transition-transform duration-500 hover:-translate-y-1.5">
+          <p class="text-xs font-semibold uppercase tracking-widest text-primary">Foundations</p>
+          <h3 class="mt-2 font-display text-3xl text-navy">Fresh</h3>
+          <p class="mt-4 text-sm leading-relaxed text-muted-foreground">Build rock-solid grammar, everyday vocabulary, and conversational confidence from your very first session.</p>
+          <div class="mt-6">
+            <span class="text-xs uppercase tracking-wider text-muted-foreground">Starting from</span>
+            <div class="mt-1 flex items-baseline gap-2">
+              <span class="font-display text-4xl text-navy">2,500</span>
+              <span class="text-xs font-semibold uppercase text-muted-foreground">EGP</span>
+              <span class="ms-2 text-sm text-muted-foreground line-through">4,000 EGP</span>
+            </div>
+          </div>
+          <ul class="mt-8 flex-1 space-y-3 text-sm text-muted-foreground">
+            <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Core grammar &amp; active vocabulary</li>
+            <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Pronunciation &amp; accent reduction</li>
+            <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Weekly progress evaluations</li>
+          </ul>
+        </article>
+
+        <!-- Package 2: Conversational -->
+        <article class="surface-card relative flex h-full flex-col rounded-3xl p-8 transition-transform duration-500 hover:-translate-y-1.5">
+          <p class="text-xs font-semibold uppercase tracking-widest text-primary">Fluency</p>
+          <h3 class="mt-2 font-display text-3xl text-navy">Conversational</h3>
+          <p class="mt-4 text-sm leading-relaxed text-muted-foreground">Break through speaking barriers with guided debates, idiomatic fluency, and real-life situational dialogue.</p>
+          <div class="mt-6">
+            <span class="text-xs uppercase tracking-wider text-muted-foreground">Starting from</span>
+            <div class="mt-1 flex items-baseline gap-2">
+              <span class="font-display text-4xl text-navy">2,500</span>
+              <span class="text-xs font-semibold uppercase text-muted-foreground">EGP</span>
+              <span class="ms-2 text-sm text-muted-foreground line-through">4,000 EGP</span>
+            </div>
+          </div>
+          <ul class="mt-8 flex-1 space-y-3 text-sm text-muted-foreground">
+            <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Real-world conversational scenarios</li>
+            <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Natural idioms &amp; native phrasing</li>
+            <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Live fluency coaching &amp; feedback</li>
+          </ul>
+        </article>
+
+        <!-- Package 3: Business English -->
+        <article class="surface-card relative flex h-full flex-col rounded-3xl p-8 transition-transform duration-500 hover:-translate-y-1.5">
+          <p class="text-xs font-semibold uppercase tracking-widest text-primary">Career</p>
+          <h3 class="mt-2 font-display text-3xl text-navy">Business English</h3>
+          <p class="mt-4 text-sm leading-relaxed text-muted-foreground">Executive communication for meetings, presentations, interviews, negotiations, and high-impact writing.</p>
+          <div class="mt-6">
+            <span class="text-xs uppercase tracking-wider text-muted-foreground">Starting from</span>
+            <div class="mt-1 flex items-baseline gap-2">
+              <span class="font-display text-4xl text-navy">2,500</span>
+              <span class="text-xs font-semibold uppercase text-muted-foreground">EGP</span>
+              <span class="ms-2 text-sm text-muted-foreground line-through">4,000 EGP</span>
+            </div>
+          </div>
+          <ul class="mt-8 flex-1 space-y-3 text-sm text-muted-foreground">
+            <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Meeting moderation &amp; pitching</li>
+            <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Professional email &amp; proposal writing</li>
+            <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Job interview preparation</li>
+          </ul>
+        </article>
+
+        <!-- Package 4: Tailored (Featured Card) -->
+        <article class="surface-card relative flex h-full flex-col rounded-3xl border-2 border-primary p-8 shadow-[var(--shadow-gold)] transition-transform duration-500 hover:-translate-y-1.5 md:col-span-2 lg:col-span-3">
+          <div class="absolute -top-3.5 start-8 rounded-full bg-primary px-4 py-1 text-xs font-semibold uppercase tracking-wider text-primary-foreground">
+            Supreme Plan
+          </div>
+          <div class="grid gap-6 lg:grid-cols-3">
+            <div class="lg:col-span-2">
+              <p class="text-xs font-semibold uppercase tracking-widest text-primary">1-to-1 Private</p>
+              <h3 class="mt-2 font-display text-3xl text-navy">Tailored for you</h3>
+              <p class="mt-4 text-sm leading-relaxed text-muted-foreground">A 100% custom curriculum built around your exact profession, target timeline, and specific goals with priority instructor scheduling.</p>
+              <ul class="mt-6 grid gap-2 text-sm text-muted-foreground sm:grid-cols-2">
+                <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Dedicated private instructor</li>
+                <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Custom curriculum tailored to your role</li>
+                <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Flexible reschedule options</li>
+                <li class="flex items-center gap-2"><span class="font-bold text-primary">✓</span> Direct tutor WhatsApp support</li>
+              </ul>
+            </div>
+            <div class="flex flex-col justify-center border-t border-border pt-6 lg:border-s lg:border-t-0 lg:ps-8 lg:pt-0">
+              <span class="text-xs uppercase tracking-wider text-muted-foreground">Starting from</span>
+              <div class="mt-1 flex items-baseline gap-2">
+                <span class="font-display text-5xl text-navy">3,000</span>
+                <span class="text-xs font-semibold uppercase text-muted-foreground">EGP</span>
+                <span class="ms-2 text-sm text-muted-foreground line-through">6,000 EGP</span>
+              </div>
+              <a href="#enroll" class="mt-6 inline-flex h-11 items-center justify-center rounded-md bg-primary px-6 text-sm font-semibold text-primary-foreground shadow transition-colors hover:bg-primary/90">
+                Enroll in Tailored
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       7. Mastery Journey (Zero to Hero)
+       ========================================================================= -->
+  <section id="journey" class="px-5 py-24">
+    <div class="mx-auto max-w-6xl">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">The roadmap</p>
+        <h2 class="mt-4 font-display text-4xl text-navy sm:text-5xl">From Zero to Hero</h2>
+        <p class="mt-4 text-muted-foreground">Our six-tier CEFR pathway takes you methodically from basic sentences to complete native-like fluency.</p>
+      </div>
+
+      <div class="mt-12 rounded-3xl border border-border/70 bg-card/60 p-6 shadow-[var(--shadow-lux)] backdrop-blur sm:p-12">
+        <ol class="journey-steps grid gap-8 sm:grid-cols-2 lg:grid-cols-6 lg:gap-4" aria-label="ToTalk learning levels from Zero to Hero">
+          <li class="journey-step">
+            <span class="journey-dot">1</span>
+            <h3 class="mt-4 font-display text-2xl text-navy">Zero</h3>
+            <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Your starting line. Learn first words and sentences.</p>
+          </li>
+          <li class="journey-step">
+            <span class="journey-dot">2</span>
+            <h3 class="mt-4 font-display text-2xl text-navy">Neo</h3>
+            <p class="mt-1 text-xs leading-relaxed text-muted-foreground">New foundations in everyday vocabulary and basic conversation.</p>
+          </li>
+          <li class="journey-step">
+            <span class="journey-dot">3</span>
+            <h3 class="mt-4 font-display text-2xl text-navy">Arrow</h3>
+            <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Direct, focused speaking on familiar topics.</p>
+          </li>
+          <li class="journey-step">
+            <span class="journey-dot">4</span>
+            <h3 class="mt-4 font-display text-2xl text-navy">Dynamo</h3>
+            <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Momentum builds. Hold longer, livelier conversations.</p>
+          </li>
+          <li class="journey-step">
+            <span class="journey-dot">5</span>
+            <h3 class="mt-4 font-display text-2xl text-navy">Elite</h3>
+            <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Polished, confident communication at work and in life.</p>
+          </li>
+          <li class="journey-step journey-step-final">
+            <span class="journey-dot">6</span>
+            <h3 class="mt-4 font-display text-2xl text-primary">Hero</h3>
+            <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Complete, native-like fluency. You've arrived.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       8. How It Works (4-Step Student Journey)
+       ========================================================================= -->
+  <section class="px-5 py-24">
+    <div class="mx-auto max-w-6xl">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">How it works</p>
+        <h2 class="mt-4 font-display text-4xl text-navy sm:text-5xl">Your journey in four steps</h2>
+      </div>
+
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="surface-card h-full rounded-2xl p-6">
+          <span class="font-display text-3xl font-bold text-primary">01</span>
+          <h3 class="mt-3 font-display text-xl text-navy">Choose your program</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Explore our General, Conversational, Business, or Tailored 1-to-1 tracks.</p>
+        </article>
+
+        <article class="surface-card h-full rounded-2xl p-6">
+          <span class="font-display text-3xl font-bold text-primary">02</span>
+          <h3 class="mt-3 font-display text-xl text-navy">Register your interest</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Complete the brief intake form with your learning goals and contact information.</p>
+        </article>
+
+        <article class="surface-card h-full rounded-2xl p-6">
+          <span class="font-display text-3xl font-bold text-primary">03</span>
+          <h3 class="mt-3 font-display text-xl text-navy">Get your learning plan</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Our academic team contacts you to evaluate your level and recommend your exact starting stage.</p>
+        </article>
+
+        <article class="surface-card h-full rounded-2xl p-6">
+          <span class="font-display text-3xl font-bold text-primary">04</span>
+          <h3 class="mt-3 font-display text-xl text-navy">Start learning</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted-foreground">Meet your assigned instructor, access your student portal materials, and start speaking.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       9. About Us (Story Time)
+       ========================================================================= -->
+  <section id="about" class="px-5 py-24">
+    <div class="mx-auto max-w-6xl">
+      <div class="grid items-center gap-12 lg:grid-cols-2">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">Our story</p>
+          <h2 class="mt-4 font-display text-4xl text-navy sm:text-5xl">More than an academy — a community of learners</h2>
+          <div class="mt-6 space-y-4 text-base leading-relaxed text-muted-foreground">
+            <p>ToTalk Academy was founded on a simple observation: most English learners in Egypt spend years memorizing grammar rules yet struggle to speak in real-world professional and personal situations.</p>
+            <p>We created an encouraging, structured environment where every student has a voice. Our Zero-to-Hero methodology combines CEFR standards with practical, speech-driven sessions guided by passionate educators.</p>
+            <p>Whether preparing for corporate presentations, IELTS examinations, or everyday conversation, we help you speak naturally and with genuine confidence.</p>
+          </div>
+        </div>
+
+        <div class="relative">
+          <img src="assets/academy-class.jpg" alt="ToTalk Academy Classroom" class="w-full rounded-3xl border border-border object-cover shadow-[var(--shadow-lux)]" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       10. Certificate / Recognition
+       ========================================================================= -->
+  <section class="px-5 py-24">
+    <div class="mx-auto max-w-4xl text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">Recognition</p>
+      <h2 class="mt-4 font-display text-4xl text-navy sm:text-5xl">A credential that speaks for you</h2>
+      <p class="mt-4 text-muted-foreground">Complete your CEFR track and earn an accredited certificate that validates your spoken and written fluency for employers worldwide.</p>
+
+      <div class="mt-10">
+        <img
+          src="assets/academy-certificate.jpg"
+          alt="ToTalk Academy Certificate"
+          class="mx-auto w-full max-w-3xl rounded-3xl border border-border object-cover shadow-[var(--shadow-lux)]"
+          width="1280"
+          height="900"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       11. Audience (Adults & Kids)
+       ========================================================================= -->
+  <section class="px-5 py-24">
+    <div class="mx-auto max-w-5xl">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">Who we teach</p>
+        <h2 class="mt-4 font-display text-4xl text-navy sm:text-5xl">Built for adults and ambitious young learners</h2>
+      </div>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-2">
+        <article class="surface-card h-full rounded-3xl p-8 transition-transform duration-500 hover:-translate-y-1.5">
+          <h3 class="font-display text-3xl text-primary">Adults &amp; Professionals</h3>
+          <p class="mt-3 leading-relaxed text-muted-foreground">Accelerate your career, excel in interviews, and communicate effortlessly in global business environments.</p>
+        </article>
+
+        <article class="surface-card h-full rounded-3xl p-8 transition-transform duration-500 hover:-translate-y-1.5">
+          <h3 class="font-display text-3xl text-primary">Kids &amp; Teens</h3>
+          <p class="mt-3 leading-relaxed text-muted-foreground">Interactive, gamified sessions that build native pronunciation, curiosity, and natural language reflexes early.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       12. FAQ Accordion
+       ========================================================================= -->
+  <section id="faq" class="px-5 py-24">
+    <div class="mx-auto max-w-3xl">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">Questions</p>
+        <h2 class="mt-4 font-display text-4xl text-navy sm:text-5xl">Everything you need to know</h2>
+      </div>
+
+      <div class="surface-card mt-10 rounded-3xl p-6" id="faq-list">
+        <details class="group border-b border-border/60 py-4" open>
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-base font-semibold text-navy">
+            What level should I start from?
+            <span class="shrink-0 text-xs text-primary transition-transform group-open:rotate-180" aria-hidden="true">▼</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">We conduct a comprehensive diagnostic assessment before your first session to place you at your exact CEFR level.</p>
+        </details>
+
+        <details class="group border-b border-border/60 py-4">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-base font-semibold text-navy">
+            How do I know my English level?
+            <span class="shrink-0 text-xs text-primary transition-transform group-open:rotate-180" aria-hidden="true">▼</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">You can take our free online placement assessment or speak with an academic advisor who evaluates your speaking, vocabulary, and grammar.</p>
+        </details>
+
+        <details class="group border-b border-border/60 py-4">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-base font-semibold text-navy">
+            Are classes online or offline?
+            <span class="shrink-0 text-xs text-primary transition-transform group-open:rotate-180" aria-hidden="true">▼</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">All sessions are conducted live online via interactive video classrooms with screen-sharing and instant teacher feedback.</p>
+        </details>
+
+        <details class="group border-b border-border/60 py-4">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-base font-semibold text-navy">
+            How long is each level?
+            <span class="shrink-0 text-xs text-primary transition-transform group-open:rotate-180" aria-hidden="true">▼</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">Levels are structured into intensive progressive blocks designed for tangible fluency gains without wasted time.</p>
+        </details>
+
+        <details class="group border-b border-border/60 py-4">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-base font-semibold text-navy">
+            How many classes per week?
+            <span class="shrink-0 text-xs text-primary transition-transform group-open:rotate-180" aria-hidden="true">▼</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">We offer flexible schedules ranging from 2 to 4 sessions per week depending on your target timeline and package.</p>
+        </details>
+
+        <details class="group border-b border-border/60 py-4">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-base font-semibold text-navy">
+            Do I receive a certificate?
+            <span class="shrink-0 text-xs text-primary transition-transform group-open:rotate-180" aria-hidden="true">▼</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">Yes, every student who completes a level and passes the exit evaluation receives an official ToTalk Academy certificate.</p>
+        </details>
+
+        <details class="group border-b border-border/60 py-4">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-base font-semibold text-navy">
+            What age groups do you accept?
+            <span class="shrink-0 text-xs text-primary transition-transform group-open:rotate-180" aria-hidden="true">▼</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">We welcome young learners from age 8 upward as well as university students and working professionals of all ages.</p>
+        </details>
+
+        <details class="group py-4">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 text-base font-semibold text-navy">
+            Can I join if I'm starting from zero?
+            <span class="shrink-0 text-xs text-primary transition-transform group-open:rotate-180" aria-hidden="true">▼</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">Absolutely. Our "Fresh" foundational track is engineered specifically for complete beginners with patient, step-by-step guidance.</p>
+        </details>
+      </div>
+
+      <div class="mt-10 text-center">
+        <p class="font-display text-2xl text-navy">Still have questions?</p>
+        <p class="mt-2 text-sm text-muted-foreground">Our academic team is ready to assist you on WhatsApp.</p>
+        <a href="https://wa.me/201012345678" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-2 font-medium text-primary hover:underline">
+          Chat with an advisor on WhatsApp &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       13. Contact Form / Lead Capture
+       ========================================================================= -->
+  <section id="contact" class="px-5 py-24">
+    <div id="enroll" class="mx-auto max-w-3xl">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">Start today</p>
+        <h2 class="mt-4 font-display text-4xl text-navy sm:text-5xl">Begin your journey</h2>
+        <p class="mt-4 text-muted-foreground">Leave your details and our team will get in touch to schedule your free diagnostic assessment.</p>
+      </div>
+
+      <form id="enroll-form" class="surface-card mt-12 grid gap-4 rounded-3xl p-8 sm:grid-cols-2" novalidate>
+        <input
+          type="text"
+          required
+          name="name"
+          autocomplete="name"
+          placeholder="Full Name"
+          aria-label="Full Name"
+          class="flex h-11 w-full rounded-md border border-input bg-background px-4 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+        />
+
+        <input
+          type="email"
+          required
+          name="email"
+          autocomplete="email"
+          placeholder="Email Address"
+          aria-label="Email Address"
+          class="flex h-11 w-full rounded-md border border-input bg-background px-4 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+        />
+
+        <input
+          type="tel"
+          required
+          name="phone"
+          autocomplete="tel"
+          placeholder="WhatsApp or Phone Number"
+          aria-label="Phone Number"
+          class="flex h-11 w-full rounded-md border border-input bg-background px-4 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+        />
+
+        <input
+          type="text"
+          name="interest"
+          placeholder="Program of Interest (e.g. Conversational, Business)"
+          aria-label="Program of Interest"
+          class="flex h-11 w-full rounded-md border border-input bg-background px-4 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+        />
+
+        <textarea
+          name="message"
+          rows="4"
+          placeholder="Tell us about your learning goals..."
+          aria-label="Message"
+          class="flex w-full rounded-md border border-input bg-background p-4 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:col-span-2"
+        ></textarea>
+
+        <button
+          type="submit"
+          class="inline-flex h-12 items-center justify-center rounded-md bg-primary px-8 text-base font-semibold text-primary-foreground shadow transition-colors hover:bg-primary/90 sm:col-span-2"
+        >
+          Submit &amp; Get Free Assessment
+        </button>
+
+        <p id="form-status" class="hidden rounded-md border border-primary/40 bg-primary/10 px-4 py-3 text-center text-sm font-medium text-navy sm:col-span-2" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+  </main>
+
+  <!-- =========================================================================
+       14. Professional Footer
+       ========================================================================= -->
+  <footer class="border-t border-border/70 bg-card/60 px-5 py-16 text-center">
+    <div class="mx-auto max-w-4xl">
+      <!-- Logo & Tagline -->
+      <a href="#top" class="inline-flex items-center gap-3">
+        <img src="assets/totalk-logo.png" alt="ToTalk Academy Logo" class="h-14 w-14 rounded-full border border-border/60 object-cover shadow-sm" />
+        <span class="font-display text-3xl font-bold tracking-tight text-navy">ToTalk</span>
+      </a>
+      <p class="mt-3 text-xs font-semibold uppercase tracking-[0.25em] text-primary">From Zero to Hero</p>
+
+      <!-- Contact Info -->
+      <div class="mb-10 mt-8 flex flex-wrap items-center justify-center gap-8 text-sm text-muted-foreground">
+        <a href="tel:+201508884609" class="flex items-center gap-2 transition-colors hover:text-primary">
+          <span class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/10 text-primary" aria-hidden="true">📞</span>
+          <span dir="ltr">+20 150 888 4609</span>
+        </a>
+        <a href="mailto:totalkacademy@gmail.com" class="flex items-center gap-2 transition-colors hover:text-primary">
+          <span class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/10 text-primary" aria-hidden="true">✉️</span>
+          <span>totalkacademy@gmail.com</span>
+        </a>
+      </div>
+
+      <!-- Social Media Buttons -->
+      <div class="mb-10 flex items-center justify-center gap-4">
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/profile.php?id=61559797940638" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="flex h-10 w-10 items-center justify-center rounded-full border border-primary/40 text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" /></svg>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/totalkacademy?lqvp=YmFmeW5lc293cjl4" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="flex h-10 w-10 items-center justify-center rounded-full border border-primary/40 text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" /></svg>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/201508884609" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="flex h-10 w-10 items-center justify-center rounded-full border border-primary/40 text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884 0 2.225.569 3.961 1.694 5.617l-.999 3.65 3.794-.966z" /></svg>
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@totalkacademy?_r=1&_t=ZS-9Cc7pyuuoFg" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="flex h-10 w-10 items-center justify-center rounded-full border border-primary/40 text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.9-.32-1.98-.23-2.75.42-.67.57-1.03 1.55-.91 2.42.06.77.56 1.48 1.25 1.83.65.34 1.48.33 2.12-.04.64-.37 1.05-1.06 1.09-1.81.04-3.76.01-7.53.01-11.29z" /></svg>
+        </a>
+      </div>
+
+      <!-- Divider & Legal -->
+      <div class="mx-auto mb-6 h-px w-16 bg-primary/40"></div>
+      <div class="text-xs uppercase tracking-widest text-muted-foreground">
+        <p>© 2026 ToTalk Academy. All rights reserved.</p>
+        <div class="mt-2 flex justify-center gap-4">
+          <a href="#" class="underline decoration-primary/30 transition-colors hover:text-primary">Privacy Policy</a>
+          <a href="#" class="underline decoration-primary/30 transition-colors hover:text-primary">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>
